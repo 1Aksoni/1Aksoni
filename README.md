@@ -338,13 +338,9 @@ I believe good software is not just about making features work. It's about build
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=1Aksoni&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github"/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=1Aksoni&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1Aksoni&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=1Aksoni&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true&custom_title=Development%20Activity"/>
+[![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=1Aksoni&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/1Aksoni)
 
 </div>
 
