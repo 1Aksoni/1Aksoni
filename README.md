@@ -388,8 +388,8 @@ I'm actively exploring opportunities where I can contribute to meaningful produc
 | **Preferred Locations** | Indore · Pune · Hyderabad · Bengaluru · Remote |
 | **Availability** | Open to opportunities · Short notice |
 | **Email** | [akshat2001soni@gmail.com](mailto:akshat2001soni@gmail.com) |
-| **Portfolio** | [Explore my work](https://new-portfolio-sand-theta.vercel.app/) |
-| **Resume** | [View my resume](https://drive.google.com/drive/folders/13jFCCWjPn1XHQJY1Idw2AoFhVVoZHF70?usp=drive_link) |
+| **Portfolio** | [Explore my work](https://akshat-portfolio-gamma.vercel.app/) |
+| **Resume** | [View my resume](https://drive.google.com/file/d/1p0Cp1Fwuev6MdYTe889rIWCtOzskUa5g/view?usp=sharing) |
 
 ---
 
