@@ -338,8 +338,7 @@ I believe good software is not just about making features work. It's about build
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=DenverCoder1)](https://git.io/streak-stats)
-
+[![GitHub Streak](https://streak-stats.demolab.com/?user=1Aksoni&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 [![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=1Aksoni&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/1Aksoni)
 
 </div>
