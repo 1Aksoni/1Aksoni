@@ -20,7 +20,7 @@
 <a href="https://www.linkedin.com/in/akshat-soni-7b0831247">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://new-portfolio-sand-theta.vercel.app/">
+<a href="https://akshat-portfolio-gamma.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://drive.google.com/drive/folders/13jFCCWjPn1XHQJY1Idw2AoFhVVoZHF70?usp=drive_link">
