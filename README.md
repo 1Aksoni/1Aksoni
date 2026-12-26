@@ -1,86 +1,422 @@
+
+<!-- ==================== HEADER ==================== -->
+
 <div align="center">
 
-# Hi, I'm Akshat Soni 👋
-### Full Stack Developer (MERN | Next.js | NestJS | PostgreSQL | AWS)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=220&section=header&text=Akshat%20Soni&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer&descAlignY=60&descSize=20"/>
 
-Building scalable, production-ready web applications, real-time systems, and cloud-backed APIs.  
-Based in **Indore, India** • Open to **Full Stack / Backend Engineering** roles (Indore, Pune, Hyderabad, Bengaluru & Remote)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Backend+Engineering+%26+API+Development;Real-Time+Systems+%26+Cloud+Architecture;Building+Software+That+Solves+Real+Problems" alt="Typing SVG" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshat-soni-7b0831247)
-[![Email](https://img.shields.io/badge/Email-akshat.soni.work%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshat.soni.work@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://new-portfolio-sand-theta.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-View_CV-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/drive/folders/13jFCCWjPn1XHQJY1Idw2AoFhVVoZHF70?usp=drive_link)
+<br/>
+
+**Designing reliable backends. Building intuitive frontends. Shipping complete products.**
+
+📍 Indore, India &nbsp; | &nbsp; 🎓 MCA — University of Hyderabad
+
+<br/>
+
+<a href="https://www.linkedin.com/in/akshat-soni-7b0831247">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://new-portfolio-sand-theta.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://drive.google.com/drive/folders/13jFCCWjPn1XHQJY1Idw2AoFhVVoZHF70?usp=drive_link">
+  <img src="https://img.shields.io/badge/Resume-View_CV-6366F1?style=for-the-badge&logo=googledocs&logoColor=white"/>
+</a>
+<a href="mailto:akshat2001soni@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-22C55E?style=flat-square&labelColor=0D1117"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ==================== ABOUT ==================== -->
 
-- **Full Stack Engineer** with hands-on experience designing REST APIs, real-time WebSocket features, role-based admin dashboards, and AWS cloud deployments.
-- **Education:** Master of Computer Applications (MCA), **University of Hyderabad** (`AIR 746` in NIMCET).
-- **Focus:** Clean backend architecture, database optimization (**PostgreSQL**, **MongoDB**, **Redis**), and modern **React / Next.js** frontends.
-- **Notice / Availability:** Actively exploring Full Stack & Backend roles; available to join on short notice.
+## `01` — About Me
 
----
+I'm a **Full Stack Software Engineer** with experience building production-grade web applications, backend services, real-time systems, and cloud-based solutions.
 
-## 🚀 Featured Projects
+My expertise lies in combining modern frontend technologies with reliable backend architecture to deliver complete, maintainable software products.
 
-| Project | Tech Stack | Highlights |
-| :--- | :--- | :--- |
-| **[Krikbuzz Live](https://github.com/1Aksoni/KRIKBUZZ)** | `React` `Node.js` `MongoDB` `Redis` `WebSockets` `Gemini AI` | Real-time cricket match center monorepo with live score updates, Redis caching, WebSocket streaming, and AI-powered insights. Deployed on Render & Vercel. |
-| **[BeAura by Megha](https://github.com/1Aksoni/beaura-by-megha)** | `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind CSS` | Full-stack e-commerce platform built for an independent fashion brand with end-to-end product catalog, cart, and order workflows on Vercel. |
-| **CarPaket** *(Production)* | `Node.js` `Express` `PostgreSQL` `Redis` `AWS S3` | Backend architecture and API workflows for a German vehicle marketplace platform. |
-| **Bookkeepa & Academy** *(Production)* | `NestJS` `PostgreSQL` `TypeScript` `AWS` | REST APIs, authentication, grading workflows, and cloud storage integrations. |
-| **Fashcycle** *(Production)* | `Node.js` `PostgreSQL` `AWS (EC2, RDS, S3)` `Nginx` `Stripe` `Razorpay` | Engineered backend services, payment gateway integrations, and full AWS cloud infrastructure for a fashion rental/resale startup. |
-| **Atal Foundation** *(Production)* | `React` `Node.js` `Express` `MongoDB` `Tailwind CSS` | Public web platform and role-based admin dashboard for managing organizational workflows. |
+```typescript
+const akshat = {
+  role: "Full Stack Software Engineer",
 
----
+  location: "Indore, India",
 
-## 🛠️ Technical Stack
+  education: {
+    degree: "Master of Computer Applications",
+    university: "University of Hyderabad",
+    achievement: "NIMCET AIR 746"
+  },
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+  expertise: [
+    "Full Stack Development",
+    "Backend Engineering",
+    "REST API Development",
+    "Real-Time Systems",
+    "Database Design",
+    "Cloud Infrastructure"
+  ],
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+  currently: {
+    building: "Reliable and scalable applications",
+    exploring: "System Design & Distributed Systems",
+    availability: "Open to new opportunities"
+  },
 
-**Backend & Databases**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**Cloud & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+  philosophy: "Write clean code. Solve real problems."
+};
+```
 
 ---
 
-## 📊 GitHub Activity
+<!-- ==================== ENGINEERING ==================== -->
+
+## `02` — What I Bring to the Table
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Backend Engineering
+
+- RESTful API development
+- Authentication & authorization
+- Modular backend architecture
+- Payment gateway integrations
+- Third-party service integrations
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Frontend Engineering
+
+- Responsive React applications
+- Next.js full stack applications
+- State management
+- Role-based admin dashboards
+- API-driven user interfaces
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ Real-Time Systems
+
+- WebSocket communication
+- Live event streaming
+- Redis caching
+- Real-time data synchronization
+- AI-powered application features
+
+</td>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & Database
+
+- AWS EC2, RDS and S3
+- PostgreSQL & MongoDB
+- Database design and optimization
+- Docker & Nginx
+- Application deployment
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## `03` — Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🏏 Krikbuzz Live</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/REAL_TIME-SYSTEM-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AI-POWERED-8B5CF6?style=flat-square"/>
+</p>
+
+A real-time cricket match centre combining live event streaming, interactive fan experiences and AI-powered insights.
+
+**Engineering Highlights**
+
+- Live scoreboard and ball-by-ball updates
+- WebSocket-based event streaming
+- Redis caching
+- AI-powered match insights
+- Monorepo architecture
+- Render and Vercel deployment
+
+**Technology**
+
+`React` `Node.js` `MongoDB` `Redis` `WebSockets` `Gemini AI`
+
+<p align="center">
+  <a href="https://github.com/1Aksoni/KRIKBUZZ">
+    <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🛍️ BeAura by Megha</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FULL_STACK-APPLICATION-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/E--COMMERCE-EC4899?style=flat-square"/>
+</p>
+
+A modern full stack e-commerce platform developed for an independent fashion brand.
+
+**Engineering Highlights**
+
+- End-to-end shopping experience
+- Product catalog management
+- Shopping cart functionality
+- Order management workflows
+- Relational database integration
+- Vercel deployment
+
+**Technology**
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind CSS`
+
+<p align="center">
+  <a href="https://github.com/1Aksoni/beaura-by-megha">
+    <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== PRODUCTION EXPERIENCE ==================== -->
+
+## `04` — Professional Engineering Experience
+
+Beyond personal projects, I've contributed to real-world production applications across multiple business domains.
+
+### 🚘 CarPaket
+**German Vehicle Marketplace**
+
+Contributed to backend architecture and API workflows for a vehicle marketplace platform.
+
+- Backend services and REST APIs
+- PostgreSQL database integration
+- Redis caching and AWS S3 integration
+
+`Node.js` `Express.js` `PostgreSQL` `Redis` `AWS S3`
+
+---
+
+### 📚 Bookkeepa & Academy
+**Accounting and Education Platform**
+
+Worked on backend services supporting authentication, educational workflows and cloud integrations.
+
+- REST API development
+- Authentication and authorization
+- Grading workflows
+- Cloud storage integrations
+
+`NestJS` `TypeScript` `PostgreSQL` `AWS`
+
+---
+
+### 👗 Fashcycle
+**Fashion Rental & Resale Platform**
+
+Engineered backend services, payment integrations and cloud infrastructure for a fashion-focused startup.
+
+- Stripe and Razorpay integrations
+- Backend service development
+- AWS infrastructure configuration
+- Nginx and application deployment
+
+`Node.js` `PostgreSQL` `AWS EC2` `AWS RDS` `AWS S3` `Nginx`
+
+---
+
+### 🏛️ Atal Foundation
+**Public Web Platform & Administration System**
+
+Contributed to a public-facing website and role-based administrative dashboard supporting organizational workflows.
+
+- Full stack application development
+- Role-based access management
+- Administrative dashboards
+- Responsive frontend interfaces
+
+`React` `Node.js` `Express.js` `MongoDB` `Tailwind CSS`
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+## `05` — Technical Arsenal
 
 <div align="center">
 
-![Akshat's GitHub Stats](https://github-readme-stats.vercel.app/api?username=1Aksoni&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=1Aksoni&layout=compact&theme=tokyonight&hide_border=true)
+### Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,html,css&theme=dark"/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=dark"/>
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark"/>
+
+### Databases & ORM
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma&theme=dark"/>
+
+### Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,vercel&theme=dark"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark"/>
 
 </div>
 
 ---
 
+<!-- ==================== ENGINEERING MINDSET ==================== -->
+
+## `06` — My Engineering Mindset
+
 <div align="center">
-  <sub>Let's build something reliable together — reach out anytime at <a href="mailto:akshat.soni.work@gmail.com">akshat.soni.work@gmail.com</a></sub>
+
+```text
+             UNDERSTAND THE PROBLEM
+                       │
+                       ▼
+              DESIGN THE SOLUTION
+                       │
+                       ▼
+             BUILD & WRITE CLEAN CODE
+                       │
+                       ▼
+              TEST & HANDLE FAILURES
+                       │
+                       ▼
+               DEPLOY & IMPROVE
+```
+
+</div>
+
+I believe good software is not just about making features work. It's about building systems that are reliable, maintainable, secure, and easy to evolve.
+
+---
+
+<!-- ==================== GITHUB ACTIVITY ==================== -->
+
+## `07` — GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=1Aksoni&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1Aksoni&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=1Aksoni&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true&custom_title=Development%20Activity"/>
+
+</div>
+
+---
+
+<!-- ==================== EDUCATION ==================== -->
+
+## `08` — Education & Achievement
+
+<table>
+<tr>
+<td width="70%">
+
+### 🎓 University of Hyderabad
+
+**Master of Computer Applications (MCA)**
+
+All India Rank **746** in NIMCET
+
+</td>
+<td align="center" width="30%">
+
+<img src="https://img.shields.io/badge/NIMCET-AIR_746-0891B2?style=for-the-badge"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== OPPORTUNITIES ==================== -->
+
+## `09` — Let's Work Together
+
+I'm actively exploring opportunities where I can contribute to meaningful products, solve challenging engineering problems, and grow alongside a strong engineering team.
+
+| | |
+| :--- | :--- |
+| **Preferred Roles** | Full Stack Developer · MERN Stack Developer · Backend Engineer |
+| **Core Expertise** | React · Next.js · Node.js · NestJS · PostgreSQL · MongoDB |
+| **Preferred Locations** | Indore · Pune · Hyderabad · Bengaluru · Remote |
+| **Availability** | Open to opportunities · Short notice |
+| **Email** | [akshat2001soni@gmail.com](mailto:akshat2001soni@gmail.com) |
+| **Portfolio** | [Explore my work](https://new-portfolio-sand-theta.vercel.app/) |
+| **Resume** | [View my resume](https://drive.google.com/drive/folders/13jFCCWjPn1XHQJY1Idw2AoFhVVoZHF70?usp=drive_link) |
+
+---
+
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
+
+### Good software starts with understanding the problem.
+
+**Let's build something meaningful.**
+
+<br/>
+
+<a href="https://www.linkedin.com/in/akshat-soni-7b0831247">
+  <img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:akshat2001soni@gmail.com">
+  <img src="https://img.shields.io/badge/Send_an_Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>Designed with purpose. Built with curiosity. Continuously improving.</sub>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=120&section=footer"/>
+
 </div>
